@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "timestamp": "2026-12-07T00:28:50Z",
-  "fetched_at": "2026-12-07T00:28:50Z",
+  "timestamp": "2026-12-07T08:46:29Z",
+  "fetched_at": "2026-12-07T08:46:29Z",
   "source": "Ecowitt",
-  "observed_at": "2026-12-07T00:28:01Z",
-  "temperatura_c": -0.1,
-  "umidita_pct": 79.0,
-  "pressione_hpa": 1028.8,
-  "vento_kmh": 0.0,
+  "observed_at": "2026-12-07T08:45:34Z",
+  "temperatura_c": 0.7,
+  "umidita_pct": 77.0,
+  "pressione_hpa": 1029.0,
+  "vento_kmh": 1.8,
   "field_observed_at": {
-    "temperatura_c": "2026-12-07T00:28:01Z",
-    "umidita_pct": "2026-12-07T00:28:01Z",
-    "pressione_hpa": "2026-12-07T00:28:01Z",
-    "vento_kmh": "2026-12-07T00:28:01Z"
+    "temperatura_c": "2026-12-07T08:45:34Z",
+    "umidita_pct": "2026-12-07T08:45:34Z",
+    "pressione_hpa": "2026-12-07T08:45:34Z",
+    "vento_kmh": "2026-12-07T08:45:34Z"
   }
 }
